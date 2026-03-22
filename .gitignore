@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+*.user
+*.suo
+
+# Скомпилированные файлы
+*.exe
+*.obj
+*.pdb
+
+# Папки сборки
+out/
+build/
