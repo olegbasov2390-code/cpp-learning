@@ -3,6 +3,7 @@
 using namespace std;
 
 int main() {
+	cout << "=== PERSONAL GREETING ASSISTANT ===" << endl;
 	string name;
 	int age;
 	cout << "What is your name?" << endl;

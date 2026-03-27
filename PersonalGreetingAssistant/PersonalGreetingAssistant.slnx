@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="PersonalGreetingAssistant/PersonalGreetingAssistant.vcxproj" />
+  <Project Path="PersonalGreetingAssistant/PersonalGreetingAssistant.vcxproj" Id="66e62864-04d2-4c37-91cf-5a2f0321b653" />
 </Solution>
